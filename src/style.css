@@ -1,0 +1,157 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0a192f;
+  color: white;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 7%;
+  background: #071426;
+  border-bottom: 1px solid #b99a50;
+}
+
+.logo {
+  background: #d6b45b;
+  color: #071426;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.header h2 {
+  color: #e5c46c;
+}
+
+.header p {
+  color: #aaa;
+  margin-top: 5px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px;
+  background: #10243e;
+}
+
+.nav a, .card a {
+  color: #e5c46c;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #0a192f, #18385a);
+}
+
+.tag {
+  color: #e5c46c;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: #e5c46c;
+}
+
+.hero p {
+  color: #c2cad5;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #d6b45b;
+  color: #071426;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #e5c46c;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 30px 20px;
+  background: #142b48;
+  border: 1px solid #52617a;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: #e5c46c;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #c2cad5;
+  margin-bottom: 20px;
+}
+
+#notes, #contact {
+  background: #10243e;
+}
+
+#contact p {
+  margin-bottom: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+  border-top: 1px solid #52617a;
+}
+
+@media (max-width: 600px) {
+  .header h2 {
+    font-size: 16px;
+  }
+
+  .nav {
+    gap: 15px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+}
